@@ -1,0 +1,7 @@
+flask
+torch
+torchvision
+numpy==1.26.4
+opencv-python
+easyocr
+Pillow

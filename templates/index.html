@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle Plate Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<button class="toggle-btn" onclick="toggleTheme()">🌙</button>
+
+<div class="container">
+    <h1>🚗 Vehicle Plate Detection</h1>
+
+    <form method="POST" enctype="multipart/form-data" onsubmit="showLoader()">
+        <input type="file" name="image" required>
+        <button type="submit">Detect Plate</button>
+    </form>
+
+    <div class="loader" id="loader"></div>
+
+    {% if image_path %}
+        <img src="{{ image_path }}" class="result-img">
+
+        <div class="result">
+            <p><b>Plate Number:</b> {{ plate_text }}</p>
+            <p><b>Confidence:</b> {{ confidence }}%</p>
+        </div>
+    {% endif %}
+</div>
+
+<script>
+function toggleTheme() {
+    document.body.classList.toggle("light-mode");
+}
+
+function showLoader() {
+    document.getElementById("loader").style.display = "block";
+}
+</script>
+
+</body>
+</html>

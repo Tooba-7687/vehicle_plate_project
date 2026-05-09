@@ -1,0 +1,6 @@
+path: C:/ML projects/vehicle_plate_project/data/yolo_format
+train: images/train
+val: images/val
+
+nc: 1
+names: ['licence']

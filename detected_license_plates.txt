@@ -1,1 +1,12 @@
-Plate 1: KLCACA2555
+Plate: LR33TEE (Detection: 82.7%, OCR: 86.56%)
+Plate: LR33TEE (Detection: 82.7%, OCR: 86.56%)
+Plate: LR33TEE (Detection: 82.7%, OCR: 86.56%)
+Plate: DZI7YXR (Detection: 81.34%, OCR: 81.11%)
+Plate: DZI7YXR (Detection: 81.34%, OCR: 81.11%)
+Plate: DZI7YXR (Detection: 81.34%, OCR: 81.11%)
+Plate: LR33TEE (Detection: 82.7%, OCR: 86.56%)
+Plate: DZI7YXR (Detection: 81.34%, OCR: 81.11%)
+Plate: LR33TEE (Detection: 82.7%, OCR: 86.56%)
+Plate: LR33TEE (Detection: 82.7%, OCR: 86.56%)
+Plate: DZI7YXR (Detection: 81.34%, OCR: 81.11%)
+[2026-05-09 22:17:13] DZI7YXR | Detection: 81.34% | OCR: 83.07%

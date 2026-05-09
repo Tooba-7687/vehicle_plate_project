@@ -105,6 +105,92 @@ button {
     margin-top: 15px;
 }
 
+.plate-text {
+    font-size: 1.2em;
+    color: #00ffcc;
+    font-weight: bold;
+    display: block;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+.confidence-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.confidence-item {
+    text-align: left;
+    padding: 10px;
+    background: rgba(0, 255, 204, 0.1);
+    border-radius: 8px;
+}
+
+.confidence-value {
+    float: right;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00bfa5, #00ffcc);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.subtitle {
+    font-size: 0.9em;
+    opacity: 0.8;
+    margin: -15px 0 20px 0;
+}
+
+
+.debug-info {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    font-size: 0.85em;
+}
+
+.debug-info summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #00ffcc;
+    padding: 10px;
+    background: rgba(0, 255, 204, 0.1);
+    border-radius: 6px;
+    user-select: none;
+}
+
+.debug-info summary:hover {
+    background: rgba(0, 255, 204, 0.2);
+}
+
+.debug-info pre {
+    margin-top: 10px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 6px;
+    overflow-x: auto;
+    color: #00ffcc;
+    font-size: 0.9em;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
 .toggle-btn {
     position: absolute;
     top: 20px;

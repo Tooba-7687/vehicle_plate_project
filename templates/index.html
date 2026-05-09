@@ -10,9 +10,10 @@
 
 <div class="container">
     <h1>🚗 Vehicle Plate Detection</h1>
+    <p class="subtitle">Advanced License Plate Recognition with OCR</p>
 
     <form method="POST" enctype="multipart/form-data" onsubmit="showLoader()">
-        <input type="file" name="image" required>
+        <input type="file" name="image" accept="image/*" required>
         <button type="submit">Detect Plate</button>
     </form>
 
@@ -22,8 +23,33 @@
         <img src="{{ image_path }}" class="result-img">
 
         <div class="result">
-            <p><b>Plate Number:</b> {{ plate_text }}</p>
-            <p><b>Confidence:</b> {{ confidence }}%</p>
+            <h2>Detection Results:</h2>
+            <p><b>📌 Plate Number:</b> <span class="plate-text">{{ plate_text }}</span></p>
+            <div class="confidence-container">
+                <div class="confidence-item">
+                    <b>Detection Confidence:</b> 
+                    <span class="confidence-value">{{ detection_confidence }}%</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: {{ detection_confidence }}%"></div>
+                    </div>
+                </div>
+                <div class="confidence-item">
+                    <b>OCR Confidence:</b> 
+                    <span class="confidence-value">{{ confidence }}%</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: {{ confidence }}%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    {% endif %}
+
+    {% if debug %}
+        <div class="debug-info">
+            <details>
+                <summary>📊 Debug Information</summary>
+                <pre>{{ debug }}</pre>
+            </details>
         </div>
     {% endif %}
 </div>
